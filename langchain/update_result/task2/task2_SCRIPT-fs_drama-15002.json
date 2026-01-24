@@ -1,0 +1,11 @@
+{
+  "task": "task2_episode_rating",
+  "episode_key": "SCRIPT-fs_drama-15002",
+  "num_scenes": 5,
+  "full_prompt": "[|system|]\n너는 드라마 편성/흥행 분석가다. 한국어로 답해라.\n규칙:\n- 텍스트로만 작성\n- 외부 변수는 모른다고 가정하고 대본 기반으로만 판단\n- 점수는 0~100 정수 1개\n- 절대 </think> 같은 태그를 출력하지 마라[|endofturn|]\n[|user|]\nepisode_key=SCRIPT-fs_drama-15002\n\n다음은 이 에피소드의 씬 스냅샷이다. 이를 바탕으로 시청 유지/흥행 가능성을 예측해줘.\n\n출력 형식:\n1) 점수(0~100)\n2) 잘 되는 이유 Top3\n3) 리스크 Top3\n4) 다음 회차로 끌고 가는 장치(있다면)\n\n에피소드 입력:\n- passage_id=SCRIPT-fs_drama-15002-00009__000000\n1) 이 씬은 가족 간의 미묘한 갈등과 세대 간 이해 차이를 효과적으로 드러내며, 특히 인영부의 경제적 현실과 고모의 언어 장벽 문제가 상업적 요소로 작용함.  \n2) Positive  \n3) 85\n\n- passage_id=SCRIPT-fs_drama-15002-00014__000001\n1) 이 씬은 감정적 공감과 일상적 위로를 통해 캐릭터 매력을 극대화하며, 자연스러운 대사와 리듬으로 관객 유지력을 높임  \n2) Positive  \n3) 85\n\n- passage_id=SCRIPT-fs_drama-15002-00015__000002\n1) 이 씬은 캐릭터 간의 갈등과 경제적 부담 문제가 두드러지며, 감정적 공감보다는 현실적인 문제 해결 시도가 주를 이룬다.  \n2) 라벨: Neutral  \n3) 총점: 45\n\n- passage_id=SCRIPT-fs_drama-15002-00016__000003\n1) 이 씬은 캐릭터 간의 미묘한 갈등과 일상적인 대화로 인해 공감각을 자극하며 긴장감을 조성한다.  \n2) 라벨: Positive  \n3) 총점: 75\n\n- passage_id=SCRIPT-fs_drama-15002-00019__000004\n1) 이 씬은 캐릭터 간의 갈등과 감정적 긴장감을 효과적으로 전달하며, 특히 마지막 대사에서의 단호한 태도와 행동 차이가 상업적 hook로 작용함.  \n2) Positive  \n3) 85\n[|endofturn|]\n[|assistant|]\n<think>\n\n</think>\n\n",
+  "raw_llm_output": "1) 82  \n2) 잘 되는 이유 Top3:  \n   - 가족 갈등과 세대 간 이해 차이의 명확한 표현  \n   - 경제적 현실과 언어 장벽 등 현실감 있는 소재 활용  \n   - 감정적 공감과 일상적 위로를 통한 캐릭터 매력 강화  \n3) 리스크 Top3:  \n   - 과도한 갈등 전개로 인한 관객 이탈 가능성  \n   - 복잡한 소재가 이해하기 어려울 수 있는 부분 존재  \n   - 현실 문제 해결 시도가 지나치게 수동적일 경우 공감도 저하",
+  "score": null,
+  "reasons_for_success": [],
+  "risks": [],
+  "next_episode_hook": ""
+}

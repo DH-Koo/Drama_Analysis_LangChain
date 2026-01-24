@@ -1,0 +1,13 @@
+{
+  "task": "task3_commercial",
+  "doc_id": "SCRIPT-fs_drama-15002",
+  "passage_id": "SCRIPT-fs_drama-15002-00016__000003",
+  "source": "/content/20per/SCRIPT-fs_drama-15002-00016.json",
+  "full_prompt": "[|system|]\n너는 드라마/OTT 상업성 평가자다. 한국어로 답해라.\n규칙:\n- 텍스트로만 작성\n- 감정이 아니라 상업성(hook/clarity/pace/캐릭터매력/갈등/명대사/제작리스크)\n- 총점은 0~100 정수 1개\n- 절대 </think> 같은 태그를 출력하지 마라[|endofturn|]\n[|user|]\ndoc_id=SCRIPT-fs_drama-15002\npassage_id=SCRIPT-fs_drama-15002-00016__000003\n\n아래 씬을 상업성 관점에서 평가해줘.\n출력 형식:\n1) 한줄 총평\n2) 라벨: Positive / Neutral / Negative\n3) 총점(0~100)\n4) 이유 3개 (불릿)\n5) 개선 제안 3개 (불릿)\n\n씬:\n[대본]\n해설]방 (밤).(탁자 앞에 앉은 인영부 사십대 중반의 인영부와 사십 정도의 인영모의 자연스러운 스넵 사진을 바라보고 있다) F.O \n대문앞 (새벽).(이모와 이모부 약수통 들고 웃으며 대문으로 온다).\n이모]당신 따라 갔다 옹께 좋기는 좋다...\n이모부]그러니께 아칙에 쪼끔만 일찍 일어 나, 운동되고 좋잖어..?\n이모](웃으며) 누가 몰러..? 춥고 귀찮응께 그러제...\n해설](대문 붙쳐만 놓고 갔다가 살짝 밀고 들어간다) \n가는 길.(달리는 기준의 차).\n기준](통화 중) 아침에 들었어, 점심 약속 얘기는 아침에 들었고 출장은 어제 결정된 거야, 지금 가고 있어.\n희주](휠) 오빠 정말 이상해, 나한테 미리 얘기 좀 해 주면 안돼..? 그러면 나중으로 미룰 수도 있었잖아.\n기준]나하고 상관없이 너 우리 어머니 느이 어머니 잘 모시고 다니잖아, 새삼스럽게 뭘 미뤄[|endofturn|]\n[|assistant|]\n<think>\n\n</think>\n\n",
+  "raw_llm_output": "1) 이 씬은 캐릭터 간의 미묘한 갈등과 일상적인 대화로 인해 공감각을 자극하며 긴장감을 조성한다.  \n2) 라벨: Positive  \n3) 총점: 75",
+  "summary": "",
+  "label": "Positive",
+  "score": null,
+  "reasons": [],
+  "improvement_suggestions": []
+}
